@@ -1,0 +1,96 @@
+{
+  "execution_status": "completed",
+  "validated_on_real_machine": false,
+  "environment": {
+    "transport": "local-backend + openclaw CLI bridge",
+    "requires": [
+      "openclaw binary on PATH",
+      "real machine or workstation environment"
+    ]
+  },
+  "steps": [
+    {
+      "name": "service-status",
+      "success": false,
+      "output": {
+        "bridge": {
+          "available": false,
+          "binary": null,
+          "configPath": "/root/.openclaw/openclaw.json",
+          "stateDir": "/root/.openclaw",
+          "logsDir": "/root/.openclaw/logs"
+        },
+        "gateway": {
+          "ok": false,
+          "status": "stopped",
+          "detail": "openclaw binary not found on PATH"
+        },
+        "currentModel": "unknown",
+        "currentAgent": "main",
+        "services": [
+          {
+            "id": "gateway",
+            "name": "OpenClaw Gateway",
+            "status": "stopped",
+            "critical": true,
+            "detail": "openclaw binary not found on PATH"
+          },
+          {
+            "id": "cli",
+            "name": "OpenClaw CLI",
+            "status": "stopped",
+            "critical": true,
+            "detail": "binary missing"
+          }
+        ],
+        "plugins": []
+      },
+      "failure_reason": "openclaw binary not found on PATH",
+      "constraints": [
+        "openclaw missing in current environment"
+      ]
+    },
+    {
+      "name": "send-message",
+      "success": false,
+      "output": [
+        {
+          "type": "error",
+          "data": "openclaw binary not found on PATH"
+        },
+        {
+          "type": "done"
+        }
+      ],
+      "failure_reason": "openclaw binary not found on PATH",
+      "constraints": [
+        "openclaw missing or agent execution failed"
+      ]
+    },
+    {
+      "name": "stream-response",
+      "success": false,
+      "output": [
+        {
+          "type": "error",
+          "data": "openclaw binary not found on PATH"
+        },
+        {
+          "type": "done"
+        }
+      ],
+      "failure_reason": "openclaw binary not found on PATH",
+      "constraints": [
+        "openclaw missing or no stream output"
+      ]
+    },
+    {
+      "name": "search-logs",
+      "success": false,
+      "output": [],
+      "failure_reason": "no log results returned",
+      "constraints": []
+    }
+  ],
+  "final_conclusion": "Validation completed with 4 failed step(s)."
+}

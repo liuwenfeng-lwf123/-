@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OpenClaw Command Center
+Comment=Desktop command center for OpenClaw chat and control
+Exec=sh -lc 'cd %k >/dev/null 2>&1'
+Terminal=false
+Categories=Development;Utility;
